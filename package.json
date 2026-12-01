@@ -1,0 +1,44 @@
+﻿{
+    "name":  "meridian-b2b-field-commerce",
+    "version":  "1.0.0-beta.1",
+    "private":  false,
+    "type":  "module",
+    "description":  "MERIDIAN - Multi-Tenant Offline-First Caribbean B2B Wholesale, Field Custody \u0026 AI Commerce App",
+    "scripts":  {
+                    "prebuild":  "node scripts/optimize-images.mjs",
+                    "optimize:images":  "node scripts/optimize-images.mjs",
+                    "dev":  "vite --port 5173 --host",
+                    "build":  "vite build",
+                    "build:debug":  "vite build --mode development",
+                    "build:beta":  "vite build --mode production",
+                    "cap:sync:debug":  "npm run build:debug \u0026\u0026 npx cap sync android",
+                    "cap:sync:beta":  "npm run build:beta \u0026\u0026 node -e \"const { execSync } = await import(\u0027node:child_process\u0027); execSync(\u0027npx cap sync android\u0027, { stdio: \u0027inherit\u0027, env: { ...process.env, CAP_ENV: \u0027production\u0027, NODE_ENV: \u0027production\u0027 } });\"",
+                    "preview":  "vite preview --port 8080 --host",
+                    "start":  "node server/prod-server.mjs",
+                    "cook:capture":  "node scripts/capture-cook-stills.mjs",
+                    "cook:gate":  "node scripts/verify-cook-dom-gate.mjs",
+                    "test":  "node -e \"const { spawnSync } = await import(\u0027node:child_process\u0027); const r = spawnSync(process.execPath, [\u0027--test\u0027, \u0027--test-concurrency=1\u0027, \u0027tests/domain.test.mjs\u0027, \u0027tests/auth-rbac-workflow.test.mjs\u0027, \u0027tests/beta1-intake-quarantine.test.mjs\u0027, \u0027tests/org-isolation-order-desk.test.mjs\u0027, \u0027tests/drive-folder-import.test.mjs\u0027], { stdio: \u0027inherit\u0027, env: { ...process.env, MERIDIAN_SKIP_CLOUD_SYNC: \u0027true\u0027, MERIDIAN_ALLOW_UNAUTH_TEST: \u0027true\u0027 } }); process.exit(r.status ?? 1);\""
+                },
+    "dependencies":  {
+                         "@capacitor/android":  "^8.6.0",
+                         "@capacitor/cli":  "^8.6.0",
+                         "@capacitor/core":  "^8.6.0",
+                         "@google-cloud/firestore":  "^9.4.0",
+                         "@phosphor-icons/react":  "^2.1.7",
+                         "lucide-react":  "^1.71.0",
+                         "pdfjs-dist":  "^4.10.38",
+                         "react":  "^19.0.0",
+                         "react-dom":  "^19.0.0"
+                     },
+    "devDependencies":  {
+                            "@tailwindcss/vite":  "^4.0.9",
+                            "@types/react":  "^19.0.0",
+                            "@types/react-dom":  "^19.0.0",
+                            "@vitejs/plugin-react":  "^4.3.4",
+                            "playwright":  "^1.51.0",
+                            "sharp":  "^0.33.5",
+                            "tailwindcss":  "^4.0.9",
+                            "typescript":  "^5.7.3",
+                            "vite":  "^6.2.0"
+                        }
+}

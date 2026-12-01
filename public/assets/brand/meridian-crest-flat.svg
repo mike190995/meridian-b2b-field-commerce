@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <!-- Architectural 2D Crest Variant (Matches Top-Left & Top-Center of 3x3 Brand Identity System Board) -->
+  <rect width="240" height="240" rx="48" fill="#F6F5F2"/>
+  <rect x="6" y="6" width="228" height="228" rx="42" stroke="#E4E1DA" stroke-width="2"/>
+
+  <!-- 1. Outer Hollow-Pillar Emerald M (#0F523E) with Window Cutouts -->
+  <path fill-rule="evenodd" clip-rule="evenodd"
+    d="M46 70L120 144L194 70V188H156V126L120 162L84 126V188H46V70ZM58 102V176H72V116L58 102ZM182 102L168 116V176H182V102Z"
+    fill="#0F523E"/>
+
+  <!-- 2. Upper Winged Terracotta Chevron & Compass Shaft (#D95D24) -->
+  <path d="M68 76H88L114 102V64H126V102L152 76H172L160 88H155L120 123L85 88H80L68 76Z" fill="#D95D24"/>
+
+  <!-- 3. Split-Faceted North Compass Arrowhead (Left Terracotta #D95D24 / Right Emerald #0F523E) -->
+  <polygon points="120,30 101,70 120,60" fill="#D95D24"/>
+  <polygon points="120,30 139,70 120,60" fill="#0F523E"/>
+
+  <!-- 4. Lower Crate U-Bracket Base (#D95D24) Nestled Between Pillars -->
+  <path d="M92 142L104 154V176H136V154L148 142V188H92V142Z" fill="#D95D24"/>
+</svg>

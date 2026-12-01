@@ -1,0 +1,902 @@
+{
+  "organization": {
+    "id": "org_carib_trade_tt",
+    "name": "CaribTrade Wholesale Ltd.",
+    "repName": "Marcus R.",
+    "repVehicle": "Items on Hand Custody",
+    "homeCurrency": "TTD",
+    "taxRate": 0.125,
+    "quickbooksMode": "QBO_OAUTH2_DEFAULT",
+    "quickbooksCompanyName": "CaribTrade Wholesale (Trinidad & Guyana)",
+    "lastCatalogWatermark": "2026-11-05T14:30:00Z"
+  },
+  "locations": [
+    {
+      "id": "loc_warehouse_pos",
+      "name": "Pt. Lisas Central Warehouse (Main Hub)",
+      "type": "CENTRAL_WAREHOUSE",
+      "code": "WH-POS-01"
+    },
+    {
+      "id": "loc_rep_on_hand_01",
+      "name": "Sales Rep Items on Hand — North/East Corridor (Rep: Marcus R.)",
+      "type": "REP_ON_HAND",
+      "code": "OH-REP-01"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust_bess_hardware",
+      "name": "Bess Hardware & Marine Supplies (Chaguanas)",
+      "tier": "TIER_A_WHOLESALE",
+      "preferredCurrency": "TTD",
+      "creditLimitTtd": 120000,
+      "balanceTtd": 34500,
+      "creditHold": false,
+      "paymentTerms": "Net 30 Days",
+      "contactPerson": "Devon Maharaj",
+      "phone": "+1 (868) 665-4410",
+      "address": "Southern Main Rd, Chaguanas, Trinidad",
+      "reorderPrediction": {
+        "daysOverdue": 16,
+        "summary": "Typically orders 4 Cases of 2-Inch Sch40 PVC Elbows & 15 Desk Fans every 14 days.",
+        "suggestedItems": [
+          {
+            "sku": "PVC-ELB-20",
+            "uom": "CASE",
+            "qty": 4
+          },
+          {
+            "sku": "FAN-10W",
+            "uom": "UNIT",
+            "qty": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": "cust_delta_electrical",
+      "name": "Delta Industrial Electrical (San Fernando)",
+      "tier": "TIER_A_WHOLESALE",
+      "preferredCurrency": "USD",
+      "creditLimitTtd": 250000,
+      "balanceTtd": 248900,
+      "creditHold": true,
+      "paymentTerms": "COD / Credit Hold Review",
+      "contactPerson": "Kerry-Ann Hosein",
+      "phone": "+1 (868) 652-8821",
+      "address": "Cipero Street Industrial Park, San Fernando",
+      "reorderPrediction": {
+        "daysOverdue": 11,
+        "summary": "High demand for IP66 200W Floodlights and Pure Sine Wave Inverters.",
+        "suggestedItems": [
+          {
+            "sku": "LED-FLD-200",
+            "uom": "CASE",
+            "qty": 2
+          },
+          {
+            "sku": "GEN-INV-3500",
+            "uom": "UNIT",
+            "qty": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cust_demerara_builders",
+      "name": "Demerara Builders Depot (Georgetown, GY)",
+      "tier": "TIER_B_EXPORT",
+      "preferredCurrency": "GYD",
+      "creditLimitTtd": 180000,
+      "balanceTtd": 42000,
+      "creditHold": false,
+      "paymentTerms": "Net 15 Export",
+      "contactPerson": "Rajendra Persaud",
+      "phone": "+592 226-7901",
+      "address": "East Bank Demerara, Georgetown, Guyana",
+      "reorderPrediction": {
+        "daysOverdue": 19,
+        "summary": "Regional export buyer frequently restocking 12\" Industrial Floor Fans & Inverter Gen-Sets.",
+        "suggestedItems": [
+          {
+            "sku": "FAN-12B",
+            "uom": "CASE",
+            "qty": 3
+          },
+          {
+            "sku": "GEN-INV-3500",
+            "uom": "UNIT",
+            "qty": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "cust_castries_marine",
+      "name": "Castries Marine & Hardware (St. Lucia)",
+      "tier": "TIER_B_EXPORT",
+      "preferredCurrency": "XCD",
+      "creditLimitTtd": 95000,
+      "balanceTtd": 12400,
+      "creditHold": false,
+      "paymentTerms": "Net 30 CARICOM",
+      "contactPerson": "Andre Jean-Baptiste",
+      "phone": "+1 (758) 452-3319",
+      "address": "Carenage Port Zone, Castries, St. Lucia",
+      "reorderPrediction": {
+        "daysOverdue": 9,
+        "summary": "Frequent CARICOM order for compact clip fans and heavy-duty PVC fittings.",
+        "suggestedItems": [
+          {
+            "sku": "FAN-08C",
+            "uom": "CASE",
+            "qty": 2
+          }
+        ]
+      }
+    }
+  ],
+  "skuAliases": {
+    "cust_bess_hardware::small fans": "FAN-10W",
+    "cust_bess_hardware::2 inch pvc elbows": "PVC-ELB-20",
+    "cust_bess_hardware::floodlights": "LED-FLD-200"
+  },
+  "products": [
+    {
+      "sku": "FAN-10W",
+      "title": "10\" BreezePro Oscillating Desk Fan",
+      "category": "Cooling & HVAC",
+      "image": "/assets/products/prod_fan_10w.png",
+      "unitPriceTtd": 165,
+      "casePriceTtd": 930,
+      "costPriceTtd": 112,
+      "casePackQty": 6,
+      "moqUnits": 1,
+      "colors": [
+        "Arctic White",
+        "Matte Slate",
+        "Safety Cobalt"
+      ],
+      "dimensions": "28cm × 22cm × 41cm",
+      "weightKg": "2.4 kg",
+      "specs": "3-Speed Copper Motor • 45W • 110V/60Hz • UL Listed",
+      "onHandStockUnits": 34,
+      "vanStockUnits": 34,
+      "warehouseStockUnits": 240,
+      "reservedWarehouseUnits": 12,
+      "reorderPointUnits": 18,
+      "keywords": [
+        "small fan",
+        "small fans",
+        "desk fan",
+        "10 inch fan",
+        "white fan",
+        "breezepro"
+      ]
+    },
+    {
+      "sku": "FAN-12B",
+      "title": "12\" Hurricane High-Velocity Floor Fan",
+      "category": "Cooling & HVAC",
+      "image": "/assets/products/prod_fan_12b.png",
+      "unitPriceTtd": 245,
+      "casePriceTtd": 920,
+      "costPriceTtd": 166,
+      "casePackQty": 4,
+      "moqUnits": 1,
+      "colors": [
+        "Matte Black",
+        "Brushed Chrome"
+      ],
+      "dimensions": "38cm × 19cm × 39cm",
+      "weightKg": "4.1 kg",
+      "specs": "All-Metal Cage • 95W High-Torque • Tilting Cradle",
+      "onHandStockUnits": 8,
+      "vanStockUnits": 8,
+      "warehouseStockUnits": 160,
+      "reservedWarehouseUnits": 8,
+      "reorderPointUnits": 12,
+      "keywords": [
+        "small fan",
+        "small fans",
+        "floor fan",
+        "12 inch fan",
+        "black fan",
+        "hurricane"
+      ]
+    },
+    {
+      "sku": "FAN-08C",
+      "title": "8\" AeroClip Compact Heavy-Duty Fan",
+      "category": "Cooling & HVAC",
+      "image": "/assets/products/prod_fan_08c.png",
+      "unitPriceTtd": 115,
+      "casePriceTtd": 840,
+      "costPriceTtd": 78,
+      "casePackQty": 8,
+      "moqUnits": 2,
+      "colors": [
+        "Graphite & Teal",
+        "Arctic White"
+      ],
+      "dimensions": "21cm × 18cm × 26cm",
+      "weightKg": "1.3 kg",
+      "specs": "Rubberized Spring Clamp • 25W Whisper Motor • Dual Speed",
+      "onHandStockUnits": 24,
+      "vanStockUnits": 24,
+      "warehouseStockUnits": 192,
+      "reservedWarehouseUnits": 0,
+      "reorderPointUnits": 16,
+      "keywords": [
+        "small fan",
+        "small fans",
+        "clip fan",
+        "8 inch fan",
+        "compact fan",
+        "aeroclip"
+      ]
+    },
+    {
+      "sku": "PVC-ELB-20",
+      "title": "2-Inch Schedule 40 PVC 90° Elbow",
+      "category": "Plumbing & Conduit",
+      "image": "/assets/products/prod_pvc_elbow.png",
+      "unitPriceTtd": 14.5,
+      "casePriceTtd": 310,
+      "costPriceTtd": 9.5,
+      "casePackQty": 24,
+      "moqUnits": 6,
+      "colors": [
+        "NSF White",
+        "Conduit Grey"
+      ],
+      "dimensions": "2\" Slip × Slip (ID 50.8mm)",
+      "weightKg": "0.18 kg",
+      "specs": "ASTM D2466 • NSF-61 Potable Rated • 280 PSI @ 23°C",
+      "onHandStockUnits": 96,
+      "vanStockUnits": 96,
+      "warehouseStockUnits": 1440,
+      "reservedWarehouseUnits": 48,
+      "reorderPointUnits": 48,
+      "keywords": [
+        "pvc",
+        "elbow",
+        "elbows",
+        "2 inch pvc",
+        "2 inch pvc elbows",
+        "fittings",
+        "sch40"
+      ]
+    },
+    {
+      "sku": "LED-FLD-200",
+      "title": "200W IP66 Architectural Die-Cast Floodlight",
+      "category": "Industrial Lighting",
+      "image": "/assets/products/prod_led_flood.png",
+      "unitPriceTtd": 490,
+      "casePriceTtd": 1840,
+      "costPriceTtd": 330,
+      "casePackQty": 4,
+      "moqUnits": 1,
+      "colors": [
+        "Anodized Gunmetal",
+        "Warm Bronze"
+      ],
+      "dimensions": "42cm × 31cm × 6.5cm",
+      "weightKg": "5.2 kg",
+      "specs": "28,000 Lumens • 5000K Daylight • 10kV Surge Guard • IP66 Marine Grade",
+      "onHandStockUnits": 6,
+      "vanStockUnits": 6,
+      "warehouseStockUnits": 88,
+      "reservedWarehouseUnits": 4,
+      "reorderPointUnits": 10,
+      "keywords": [
+        "floodlight",
+        "floodlights",
+        "led",
+        "200w",
+        "outdoor light",
+        "ip66"
+      ]
+    },
+    {
+      "sku": "GEN-INV-3500",
+      "title": "3500W Pure Sine Wave Silent Inverter Generator",
+      "category": "Power & Machinery",
+      "image": "/assets/products/prod_inverter_gen.png",
+      "unitPriceTtd": 5400,
+      "casePriceTtd": 10200,
+      "costPriceTtd": 3750,
+      "casePackQty": 2,
+      "moqUnits": 1,
+      "colors": [
+        "Emerald & Titanium",
+        "Tactical Slate"
+      ],
+      "dimensions": "58cm × 34cm × 51cm",
+      "weightKg": "31.5 kg",
+      "specs": "THD < 2.5% • Electric Key Start • 58 dBA Eco-Throttle • Dual 120V/30A RV",
+      "onHandStockUnits": 2,
+      "vanStockUnits": 2,
+      "warehouseStockUnits": 18,
+      "reservedWarehouseUnits": 2,
+      "reorderPointUnits": 4,
+      "keywords": [
+        "generator",
+        "inverter",
+        "3500w",
+        "power",
+        "genset"
+      ]
+    },
+    {
+      "sku": "BRK-DIN-63A",
+      "title": "63A Dual-Pole DIN Rail Miniature Circuit Breaker",
+      "category": "Industrial Lighting",
+      "image": "/assets/products/prod_led_flood.png",
+      "unitPriceTtd": 95,
+      "casePriceTtd": 1080,
+      "costPriceTtd": 62,
+      "casePackQty": 12,
+      "moqUnits": 2,
+      "colors": [
+        "Safety Grey",
+        "Hi-Vis Orange"
+      ],
+      "dimensions": "8.5cm × 3.6cm × 7.4cm",
+      "weightKg": "0.32 kg",
+      "specs": "IEC 60898-1 • 10kA Breaking Capacity • C-Curve Thermal Magnetic",
+      "onHandStockUnits": 48,
+      "vanStockUnits": 48,
+      "warehouseStockUnits": 360,
+      "reservedWarehouseUnits": 0,
+      "reorderPointUnits": 24,
+      "keywords": [
+        "breaker",
+        "circuit breaker",
+        "63a",
+        "din rail",
+        "mcb",
+        "electrical"
+      ]
+    },
+    {
+      "sku": "SEAL-PTFE-12",
+      "title": "1/2\" High-Density PTFE Thread Seal Tape (Industrial Roll)",
+      "category": "Plumbing & Conduit",
+      "image": "/assets/products/prod_pvc_elbow.png",
+      "unitPriceTtd": 8.5,
+      "casePriceTtd": 360,
+      "costPriceTtd": 5.2,
+      "casePackQty": 48,
+      "moqUnits": 12,
+      "colors": [
+        "PTFE White",
+        "Gas Yellow"
+      ],
+      "dimensions": "12mm × 13.7m × 0.1mm",
+      "weightKg": "0.04 kg",
+      "specs": "UL Listed • 1.2 g/cm³ High Density • -190°C to +260°C Rated",
+      "onHandStockUnits": 120,
+      "vanStockUnits": 120,
+      "warehouseStockUnits": 1200,
+      "reservedWarehouseUnits": 0,
+      "reorderPointUnits": 60,
+      "keywords": [
+        "tape",
+        "thread tape",
+        "ptfe",
+        "teflon",
+        "seal tape",
+        "plumbing"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "QT-8840",
+      "customerId": "cust_bess_hardware",
+      "customerName": "Bess Hardware & Marine Supplies (Chaguanas)",
+      "repName": "Marcus R. (Items on Hand)",
+      "workflow": "WF2_WAREHOUSE_QUOTE",
+      "status": "PENDING_ADMIN",
+      "createdAt": "2026-11-05T13:15:00Z",
+      "reservationExpiresAt": "2026-11-11T13:15:00Z",
+      "currency": "TTD",
+      "totalBaseTtd": 5520,
+      "notes": "Warehouse pallet delivery requested for Thursday morning.",
+      "lines": [
+        {
+          "sku": "LED-FLD-200",
+          "title": "200W IP66 Architectural Die-Cast Floodlight",
+          "uom": "CASE",
+          "qty": 3,
+          "unitEquivQty": 12,
+          "unitPriceBaseTtd": 1840,
+          "lineTotalBaseTtd": 5520
+        }
+      ]
+    },
+    {
+      "id": "QT-8837",
+      "customerId": "cust_demerara_builders",
+      "customerName": "Demerara Builders Depot (Georgetown, GY)",
+      "repName": "Marcus R. (Items on Hand)",
+      "workflow": "WF3_BACKORDER_PO",
+      "status": "PENDING_ADMIN",
+      "createdAt": "2026-11-05T11:40:00Z",
+      "reservationExpiresAt": "2026-11-11T11:40:00Z",
+      "currency": "GYD",
+      "totalBaseTtd": 10200,
+      "notes": "Requires admin approval to convert to CARICOM export PO.",
+      "lines": [
+        {
+          "sku": "GEN-INV-3500",
+          "title": "3500W Pure Sine Wave Silent Inverter Generator",
+          "uom": "CASE",
+          "qty": 1,
+          "unitEquivQty": 2,
+          "unitPriceBaseTtd": 10200,
+          "lineTotalBaseTtd": 10200
+        }
+      ]
+    }
+  ],
+  "onHandReceipts": [
+    {
+      "id": "INV-OH-2041",
+      "idempotencyKey": "019305ab-7120-7c10-9a11-001122334455",
+      "customerId": "cust_bess_hardware",
+      "customerName": "Bess Hardware & Marine Supplies (Chaguanas)",
+      "repName": "Marcus R. (Items on Hand)",
+      "workflow": "WF1_ON_HAND_IMMEDIATE",
+      "status": "COMPLETED_ON_HAND_SALE",
+      "createdAt": "2026-11-05T10:05:00Z",
+      "currency": "TTD",
+      "totalBaseTtd": 1860,
+      "paymentMethod": "CASH_ON_HANDOVER",
+      "deliveryNotes": "Handed over directly from Rep Items on Hand at Chaguanas showroom.",
+      "lines": [
+        {
+          "sku": "FAN-10W",
+          "title": "10\" BreezePro Oscillating Desk Fan",
+          "uom": "CASE",
+          "qty": 2,
+          "unitEquivQty": 12,
+          "unitPriceBaseTtd": 930,
+          "lineTotalBaseTtd": 1860
+        }
+      ]
+    }
+  ],
+  "vanReceipts": [
+    {
+      "id": "INV-OH-2041",
+      "idempotencyKey": "019305ab-7120-7c10-9a11-001122334455",
+      "customerId": "cust_bess_hardware",
+      "customerName": "Bess Hardware & Marine Supplies (Chaguanas)",
+      "repName": "Marcus R. (Items on Hand)",
+      "workflow": "WF1_ON_HAND_IMMEDIATE",
+      "status": "COMPLETED_ON_HAND_SALE",
+      "createdAt": "2026-11-05T10:05:00Z",
+      "currency": "TTD",
+      "totalBaseTtd": 1860,
+      "paymentMethod": "CASH_ON_HANDOVER",
+      "deliveryNotes": "Handed over directly from Rep Items on Hand at Chaguanas showroom.",
+      "lines": [
+        {
+          "sku": "FAN-10W",
+          "title": "10\" BreezePro Oscillating Desk Fan",
+          "uom": "CASE",
+          "qty": 2,
+          "unitEquivQty": 12,
+          "unitPriceBaseTtd": 930,
+          "lineTotalBaseTtd": 1860
+        }
+      ]
+    }
+  ],
+  "quickbooksSyncLog": [
+    {
+      "id": "QB-SYNC-902",
+      "entityType": "INVOICE",
+      "sourceRef": "INV-OH-2041",
+      "customerName": "Bess Hardware & Marine Supplies",
+      "targetSystem": "QBO_OAUTH2",
+      "qbDocNumber": "QBO-INV-10492",
+      "amountBaseTtd": 1860,
+      "status": "SYNCED",
+      "syncedAt": "2026-11-05T10:06:12Z",
+      "latencyMs": 380
+    },
+    {
+      "id": "QB-SYNC-901",
+      "entityType": "PURCHASE_ORDER",
+      "sourceRef": "QT-8831 -> PO-4410",
+      "customerName": "Castries Marine & Hardware",
+      "targetSystem": "QBO_OAUTH2",
+      "qbDocNumber": "QBO-PO-8821",
+      "amountBaseTtd": 3720,
+      "status": "SYNCED",
+      "syncedAt": "2026-11-05T09:18:44Z",
+      "latencyMs": 415
+    }
+  ],
+  "stagedSpecItems": [
+    {
+      "onHandStockUnits": 12,
+      "warehouseStockUnits": 120,
+      "sku": "VLV-CHK-150",
+      "title": "SKU: VLV-CHK-150 — 1",
+      "category": "Plumbing & Conduit",
+      "unitPriceTtd": 210,
+      "casePriceTtd": 1159,
+      "casePackQty": 6,
+      "moqUnits": 2,
+      "dimensions": "24.0cm × 16.0cm × 14.0cm",
+      "weightKg": "3.2 kg",
+      "specs": "SKU: VLV-CHK-150 — 1.5\" Bronze Swing Check Valve (300 PSI), Unit Price TT$ 210, Case of 8, PTFE Renewable Disc.",
+      "confidence": 0.968,
+      "imported": false
+    },
+    {
+      "onHandStockUnits": 12,
+      "warehouseStockUnits": 120,
+      "sku": "VLV-BRS-200",
+      "title": "2\" Forged Brass Full-Port Ball Valve (600 WOG)",
+      "category": "Plumbing & Conduit",
+      "unitPriceTtd": 285,
+      "casePriceTtd": 1590,
+      "casePackQty": 6,
+      "moqUnits": 2,
+      "dimensions": "14.2cm × 9.8cm × 11.0cm",
+      "weightKg": "1.85 kg",
+      "specs": "CW617N Forged Brass • PTFE Seats • ISO 9001 • 600 PSI WOG",
+      "confidence": 0.984,
+      "imported": false
+    },
+    {
+      "onHandStockUnits": 4,
+      "warehouseStockUnits": 36,
+      "sku": "PMP-JET-150",
+      "title": "1.5HP Cast-Iron Shallow Well Jet Pump (Dual Voltage)",
+      "category": "Power & Machinery",
+      "unitPriceTtd": 1890,
+      "casePriceTtd": 3600,
+      "casePackQty": 2,
+      "moqUnits": 1,
+      "dimensions": "48cm × 24cm × 29cm",
+      "weightKg": "19.4 kg",
+      "specs": "115V/230V TEFC Copper Winding • 92 L/min Max Flow • Thermal Overload",
+      "confidence": 0.971,
+      "imported": false
+    }
+  ],
+  "inventoryLedger": [
+    {
+      "id": "LEDGER-1002",
+      "idempotencyKey": "019305ab-7120-7c10-9a11-001122334455",
+      "sku": "FAN-10W",
+      "productTitle": "10\" BreezePro Oscillating Desk Fan",
+      "eventType": "SALE_ON_HAND",
+      "deltaOnHandUnits": -12,
+      "deltaWarehouseUnits": 0,
+      "deltaReservedUnits": 0,
+      "actorName": "Marcus R. (Sales Rep)",
+      "referenceId": "INV-OH-2041",
+      "createdAt": "2026-11-05T10:05:00Z",
+      "notes": "Immediate On-Hand Sale to Bess Hardware (2 Cases / 12 Units)"
+    },
+    {
+      "id": "LEDGER-1001",
+      "idempotencyKey": "019305a0-1000-7a00-8000-001122334400",
+      "sku": "LED-FLD-200",
+      "productTitle": "200W IP66 Architectural Die-Cast Floodlight",
+      "eventType": "QUOTE_RESERVE",
+      "deltaOnHandUnits": 0,
+      "deltaWarehouseUnits": 0,
+      "deltaReservedUnits": 12,
+      "actorName": "Marcus R. (Sales Rep)",
+      "referenceId": "QT-8840",
+      "createdAt": "2026-11-05T13:15:00Z",
+      "notes": "24h Warehouse Soft Reservation for QT-8840 (3 Cases / 12 Units)"
+    }
+  ],
+  "stockTransfers": [
+    {
+      "id": "TRF-1001",
+      "sku": "FAN-12B",
+      "productTitle": "12\" Hurricane High-Velocity Floor Fan",
+      "requestedByRep": "Marcus R.",
+      "unitQty": 12,
+      "direction": "WAREHOUSE_TO_ON_HAND",
+      "status": "IN_TRANSIT_TO_REP",
+      "createdAt": "2026-11-09T08:15:00Z",
+      "updatedAt": "2026-11-09T08:30:00Z",
+      "notes": "Dispatched from Pt. Lisas Central Warehouse — awaiting Rep confirmation into Items on Hand."
+    },
+    {
+      "id": "TRF-1002",
+      "sku": "LED-FLD-200",
+      "productTitle": "200W IP66 Architectural Die-Cast Floodlight",
+      "requestedByRep": "Marcus R.",
+      "unitQty": 8,
+      "direction": "WAREHOUSE_TO_ON_HAND",
+      "status": "REQUESTED_BY_REP",
+      "createdAt": "2026-11-09T09:10:00Z",
+      "updatedAt": "2026-11-09T09:10:00Z",
+      "notes": "Requested for San Fernando industrial route restock."
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_super_admin_senmizu",
+      "email": "hello@senmizu.com",
+      "passwordHash": "e6f6b2ddfcce2d448f94263b5f7303bad4a476f84d88bac0ae6e11c29dc0a1d5",
+      "name": "Senmizu Super Admin",
+      "role": "SUPER_ADMIN",
+      "orgId": "org_senmizu_hq",
+      "organizationName": "Senmizu Platform Governance HQ",
+      "status": "ACTIVE",
+      "phone": "+1 (868) 700-1000",
+      "createdAt": "2026-11-01T08:00:00Z",
+      "lastLoginAt": "2026-11-17T13:11:48.030Z"
+    },
+    {
+      "id": "usr_admin_caribtrade",
+      "email": "mike190995@gmail.com",
+      "passwordHash": "e6f6b2ddfcce2d448f94263b5f7303bad4a476f84d88bac0ae6e11c29dc0a1d5",
+      "name": "Michael Gordon (Organization Admin)",
+      "role": "ADMIN",
+      "orgId": "org_carib_trade_tt",
+      "organizationName": "CaribTrade Wholesale Ltd.",
+      "status": "ACTIVE",
+      "phone": "+1 (868) 622-9010",
+      "createdAt": "2026-11-01T08:15:00Z",
+      "lastLoginAt": "2026-11-17T13:11:15.925Z"
+    },
+    {
+      "id": "usr_sales_rep_caribtrade",
+      "email": "mikerongordon@gmail.com",
+      "passwordHash": "e6f6b2ddfcce2d448f94263b5f7303bad4a476f84d88bac0ae6e11c29dc0a1d5",
+      "name": "Mikeron Gordon (Field Sales Rep)",
+      "role": "SALES_REP",
+      "orgId": "org_carib_trade_tt",
+      "organizationName": "CaribTrade Wholesale Ltd.",
+      "status": "ACTIVE",
+      "assignedLocationId": "loc_rep_on_hand_01",
+      "phone": "+1 (868) 681-4420",
+      "createdAt": "2026-11-01T08:30:00Z",
+      "lastLoginAt": "2026-11-17T13:11:47.199Z"
+    }
+  ],
+  "signupRequests": [
+    {
+      "id": "SIGNUP-101",
+      "name": "Tariq Mohammed",
+      "email": "tariq.m@caribtrade.tt",
+      "passwordHash": "e6f6b2ddfcce2d448f94263b5f7303bad4a476f84d88bac0ae6e11c29dc0a1d5",
+      "requestedRole": "SALES_REP",
+      "orgId": "org_carib_trade_tt",
+      "organizationName": "CaribTrade Wholesale Ltd.",
+      "phone": "+1 (868) 741-2290",
+      "notes": "South Corridor & San Fernando Industrial Field Representative",
+      "status": "PENDING_APPROVAL",
+      "createdAt": "2026-11-09T14:20:00Z"
+    },
+    {
+      "id": "SIGNUP-102",
+      "name": "Alicia Persaud",
+      "email": "alicia@demerarawholesale.gy",
+      "passwordHash": "e6f6b2ddfcce2d448f94263b5f7303bad4a476f84d88bac0ae6e11c29dc0a1d5",
+      "requestedRole": "ADMIN",
+      "orgId": "org_demerara_gy",
+      "organizationName": "Demerara Wholesale & Distribution Ltd.",
+      "phone": "+592 610-8831",
+      "notes": "Requesting Organization Admin onboarding for Georgetown Warehouse Hub",
+      "status": "PENDING_APPROVAL",
+      "createdAt": "2026-11-10T09:15:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NOTIF-9001",
+      "orgId": "org_carib_trade_tt",
+      "organizationName": "CaribTrade Wholesale Ltd.",
+      "targetRole": "ADMIN",
+      "targetAdminEmails": [
+        "mike190995@gmail.com"
+      ],
+      "type": "ORDER_CHECKOUT_SUBMITTED",
+      "title": "Field Order Checkout — Bess Hardware & Marine Supplies",
+      "body": "Mikeron Gordon (mikerongordon@gmail.com) completed checkout (INV-OH-2041 + QT-8840) totaling TT$ 7,380.00. Quote QT-8840 awaits Admin approval.",
+      "createdAt": "2026-11-05T13:15:05Z",
+      "readBy": [],
+      "orderSummary": {
+        "receiptId": "INV-OH-2041",
+        "quoteId": "QT-8840",
+        "backorderPoId": null,
+        "customerId": "cust_bess_hardware",
+        "customerName": "Bess Hardware & Marine Supplies (Chaguanas)",
+        "repEmail": "mikerongordon@gmail.com",
+        "repName": "Mikeron Gordon (Field Sales Rep)",
+        "totalBaseTtd": 7380,
+        "currency": "TTD",
+        "requiresAdminApproval": true
+      }
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org_carib_trade_tt",
+      "name": "CaribTrade Wholesale Ltd.",
+      "homeCurrency": "TTD",
+      "taxRate": 0.125,
+      "quickbooksCompanyName": "CaribTrade Wholesale (Trinidad & Guyana)",
+      "status": "ACTIVE",
+      "activeUsersCount": 2,
+      "productsCount": 8,
+      "createdAt": "2026-11-01T08:00:00Z"
+    },
+    {
+      "id": "org_senmizu_hq",
+      "name": "Senmizu Platform Governance HQ",
+      "homeCurrency": "TTD",
+      "taxRate": 0.125,
+      "quickbooksCompanyName": "Senmizu Cloud Enterprise",
+      "status": "ACTIVE",
+      "activeUsersCount": 1,
+      "productsCount": 0,
+      "createdAt": "2026-11-01T08:00:00Z"
+    }
+  ],
+  "platformAuditLog": [
+    {
+      "id": "AUD-1015",
+      "timestamp": "2026-11-17T13:11:48.030Z",
+      "actorEmail": "hello@senmizu.com",
+      "actorRole": "SUPER_ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_senmizu_hq",
+      "details": "Senmizu Super Admin (SUPER_ADMIN) authenticated into Senmizu Platform Governance HQ."
+    },
+    {
+      "id": "AUD-1014",
+      "timestamp": "2026-11-17T13:11:47.199Z",
+      "actorEmail": "mikerongordon@gmail.com",
+      "actorRole": "SALES_REP",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Mikeron Gordon (Field Sales Rep) (SALES_REP) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1013",
+      "timestamp": "2026-11-17T13:11:15.925Z",
+      "actorEmail": "mike190995@gmail.com",
+      "actorRole": "ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Michael Gordon (Organization Admin) (ADMIN) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1012",
+      "timestamp": "2026-11-17T13:10:43.584Z",
+      "actorEmail": "hello@senmizu.com",
+      "actorRole": "SUPER_ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_senmizu_hq",
+      "details": "Senmizu Super Admin (SUPER_ADMIN) authenticated into Senmizu Platform Governance HQ."
+    },
+    {
+      "id": "AUD-1011",
+      "timestamp": "2026-11-17T12:46:12.545Z",
+      "actorEmail": "mike190995@gmail.com",
+      "actorRole": "ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Michael Gordon (Organization Admin) (ADMIN) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1010",
+      "timestamp": "2026-11-17T12:36:30.510Z",
+      "actorEmail": "mikerongordon@gmail.com",
+      "actorRole": "SALES_REP",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Mikeron Gordon (Field Sales Rep) (SALES_REP) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1009",
+      "timestamp": "2026-11-17T12:34:25.398Z",
+      "actorEmail": "mike190995@gmail.com",
+      "actorRole": "ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Michael Gordon (Organization Admin) (ADMIN) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1008",
+      "timestamp": "2026-11-17T04:29:55.423Z",
+      "actorEmail": "mike190995@gmail.com",
+      "actorRole": "ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Michael Gordon (Organization Admin) (ADMIN) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1007",
+      "timestamp": "2026-11-17T04:29:22.960Z",
+      "actorEmail": "hello@senmizu.com",
+      "actorRole": "SUPER_ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_senmizu_hq",
+      "details": "Senmizu Super Admin (SUPER_ADMIN) authenticated into Senmizu Platform Governance HQ."
+    },
+    {
+      "id": "AUD-1006",
+      "timestamp": "2026-11-17T04:28:09.834Z",
+      "actorEmail": "mikerongordon@gmail.com",
+      "actorRole": "SALES_REP",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Mikeron Gordon (Field Sales Rep) (SALES_REP) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1005",
+      "timestamp": "2026-11-17T04:27:07.729Z",
+      "actorEmail": "mike190995@gmail.com",
+      "actorRole": "ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Michael Gordon (Organization Admin) (ADMIN) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1004",
+      "timestamp": "2026-11-17T04:26:50.901Z",
+      "actorEmail": "hello@senmizu.com",
+      "actorRole": "SUPER_ADMIN",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_senmizu_hq",
+      "details": "Senmizu Super Admin (SUPER_ADMIN) authenticated into Senmizu Platform Governance HQ."
+    },
+    {
+      "id": "AUD-1003",
+      "timestamp": "2026-11-17T04:26:37.292Z",
+      "actorEmail": "mikerongordon@gmail.com",
+      "actorRole": "SALES_REP",
+      "action": "USER_LOGIN_SUCCESS",
+      "target": "org_carib_trade_tt",
+      "details": "Mikeron Gordon (Field Sales Rep) (SALES_REP) authenticated into CaribTrade Wholesale Ltd.."
+    },
+    {
+      "id": "AUD-1001",
+      "timestamp": "2026-11-01T08:30:00Z",
+      "actorEmail": "hello@senmizu.com",
+      "actorRole": "SUPER_ADMIN",
+      "action": "PROVISION_ORGANIZATION_ACCOUNTS",
+      "target": "org_carib_trade_tt",
+      "details": "Provisioned Admin (mike190995@gmail.com) and Sales Rep (mikerongordon@gmail.com) with strict RBAC isolation."
+    }
+  ],
+  "quarantineRecords": [
+    {
+      "id": "QRN-3001",
+      "sku": "FAN-12B",
+      "productName": "12-inch Hurricane High-Velocity Floor Fan",
+      "productTitle": "12-inch Hurricane High-Velocity Floor Fan",
+      "quantityUnits": 3,
+      "damagedUnits": 3,
+      "remainingUnits": 3,
+      "unitCostBaseTtd": 145,
+      "status": "QUARANTINED",
+      "supplierName": "Guangzhou BreezePro Industrial Electric",
+      "invoiceNumber": "SUP-INV-7719",
+      "receivedAt": "2026-11-08T15:20:00Z",
+      "createdAt": "2026-11-08T15:20:00Z",
+      "damageNotes": "Outer carton crushed during Pt. Lisas port unloading; fan guards dented.",
+      "conditionNotes": "Outer carton crushed during Pt. Lisas port unloading; fan guards dented.",
+      "resolutions": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 220" fill="none">
+  <rect width="780" height="220" rx="28" fill="#F6F5F2"/>
+  <rect x="4" y="4" width="772" height="212" rx="24" stroke="#E4E1DA" stroke-width="2"/>
+  <g transform="translate(22, -10)">
+    <g stroke="#121413" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 1. Top-Left & Top-Right Isometric Roof Bars (All edges exact +/-30.0°) -->
+    <polygon points="43,77.5 114.5,36.2 106,53.1 63.5,77.7 73.5,83.5 63.5,89.3" fill="#1B6E53"/>
+    <polygon points="197,77.5 125.5,36.2 134,53.1 176.5,77.7 166.5,83.5 176.5,89.3" fill="#145A43"/>
+
+    <!-- 2. Inner Vertical Shadow Walls of Top Roof Bars (Parallel +30°/-30° 4-point strips) -->
+    <polygon points="63.5,77.7 106,53.1 99.5,68.5 73.5,83.5" fill="#0B3B2B"/>
+    <polygon points="176.5,77.7 134,53.1 140.5,68.5 166.5,83.5" fill="#0E4835"/>
+
+    <!-- 3. 3D Inner Bevel Strips of the Steep M-Arms (Collinear landing at 97.5,130.8 on rising M-shoulder) -->
+    <polygon points="63.5,89.3 73.5,83.5 97.5,130.8 88.5,138.5" fill="#1D7558"/>
+    <polygon points="176.5,89.3 166.5,83.5 142.5,130.8 151.5,138.5" fill="#17644B"/>
+
+    <!-- 4. Lower-Left Window Inner Depth Planes (All isometric edges locked to exact +30.0° / -30.0°) -->
+    <polygon points="54.5,99.5 64.5,119.3 64.5,158.0 54.5,163.8" fill="#0B3B2B"/>
+    <polygon points="54.5,163.8 64.5,158.0 108.5,183.4 108.5,195.0" fill="#1B6E53"/>
+    <polygon points="64.5,141.5 74.7,135.6 79.0,144.1 64.5,152.5" fill="#1B6E53"/>
+    <polygon points="64.5,152.5 79.0,144.1 83.2,152.7 69.3,160.8 64.5,158.0" fill="#0B3B2B"/>
+    <polygon points="85.5,161.0 108.5,139.0 108.5,148.5" fill="#0B3B2B"/>
+
+    <!-- 5. Lower-Right Window Inner Depth Planes (Symmetrical around x = 120, exact -30.0° / +30.0°) -->
+    <polygon points="185.5,99.5 175.5,119.3 175.5,158.0 185.5,163.8" fill="#17644B"/>
+    <polygon points="185.5,163.8 175.5,158.0 131.5,183.4 131.5,195.0" fill="#145A43"/>
+    <polygon points="175.5,141.5 165.3,135.6 161.0,144.1 175.5,152.5" fill="#145A43"/>
+    <polygon points="175.5,152.5 161.0,144.1 156.8,152.7 170.7,160.8 175.5,158.0" fill="#093023"/>
+    <polygon points="154.5,161.0 131.5,139.0 131.5,148.5" fill="#093023"/>
+
+    <!-- 6. Continuous Coplanar Front-Left M-Face (Parallel steep M-arm & parallel rising M-shoulder) -->
+    <path fill-rule="evenodd" clip-rule="evenodd"
+      d="M43,77.5 L63.5,89.3 L88.5,138.5 L108.5,121.5 L120,149 L120,215.5 L43,171 Z M54.5,99.5 L85.5,161.0 L108.5,139.0 L108.5,195.0 L54.5,163.8 Z"
+      fill="#145E46"/>
+
+    <!-- 7. Continuous Coplanar Front-Right M-Face -->
+    <path fill-rule="evenodd" clip-rule="evenodd"
+      d="M197,77.5 L176.5,89.3 L151.5,138.5 L131.5,121.5 L120,149 L120,215.5 L197,171 Z M185.5,99.5 L154.5,161.0 L131.5,139.0 L131.5,195.0 L185.5,163.8 Z"
+      fill="#0F4D39"/>
+
+    <!-- 8. Central Faceted Upward Compass Arrow -->
+    <polygon points="120,25 89,93 108.5,86 108.5,121.5 120,149" fill="#E0652C"/>
+    <polygon points="120,25 151,93 131.5,86 131.5,121.5 120,149" fill="#BD4C1B"/>
+  </g>
+  </g>
+  <text x="252" y="116" fill="#0F523E" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="68" font-weight="800" letter-spacing="4">MERIDIAN</text>
+  <rect x="254" y="134" width="176" height="36" rx="18" fill="#D95D24"/>
+  <text x="342" y="158" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="17" font-weight="700" letter-spacing="2.5">TRADE OS</text>
+  <text x="446" y="157" fill="#525856" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" letter-spacing="0.8">B2B WHOLESALE &amp; FIELD INVENTORY</text>
+</svg>
